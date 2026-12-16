@@ -55,7 +55,20 @@ Each entry preserves its own methods, versions and research boundaries. This pre
 | [RGDS Independent Study](https://github.com/node-and-norm/rgds-independent-study) | Exploratory study of decision records in regulated drug development | Supporting records for retained quantitative claims and substantive review |
 | [AI Assistance Governance](https://github.com/node-and-norm/rgds-ai-governance) | Working method for recording AI participation and the human basis for a decision | Empirical field evaluation |
 
-The [Poenitentia Institutionum chapter](https://nodeandnorm.org/research/#poenitentia) has a public introduction. Its manuscript repository remains private.
+## Selected publications
+
+**Preprint**
+
+Mark Julius Banasihan. [From Formal Authority to Practical Human Control: A traceable method for reconstructing human control in automated decisions](https://doi.org/10.5281/zenodo.24061609). Zenodo, November 8, 2026. The [software release](https://github.com/node-and-norm/trust-autonomy-evidence/releases/tag/v0.18.0) has its own citation.
+
+**Book chapters**
+
+Jane F. Adolphe and Łukasz Mirosław edited [*AI and the Catholic Perspective*](https://enroutebooksandmedia.com/books/aiandthecatholicperspective/), published by En Route Books and Media in 2026. The December 14 paperback carries ISBN 9798888707203.
+
+- **Part IV.** Naveen Kumar Puppala, Mark Julius Banasihan, and Filip Ponulak. “Can You Trust AI with Your Faith? Introducing SAICRED: A Standard for Assessing AI for Catholic Reliability and Doctrinal Fidelity.” [CDFI scoring rules](https://github.com/node-and-norm/cdfi-framework)
+- **Part VI.** Mark Julius Banasihan. “Poenitentia institutionum: Prudence, Responsibility, and Institutional Repentance in the Age of Artificial Intelligence.” [Research overview](https://nodeandnorm.org/research/#poenitentia)
+
+The chapter citations refer to the published volume. The research manuscript archive remains private.
 
 ## Review and reuse
 
@@ -83,4 +96,4 @@ CEC also retains a separate [Catholic-pilot v0.4.1-dev prerelease](https://githu
 
 Mark Julius Banasihan works with AI agents on the program and is accountable for what is published. Read the [AI-use statement](https://nodeandnorm.org/about/research-integrity/#ai-use) alongside each repository's own disclosure and review records. An AI-assisted replay or review within the program is not independent external validation.
 
-[Research integrity](https://nodeandnorm.org/about/research-integrity/) · [ORCID](https://orcid.org/0009-0001-8121-2878) · [Shared visual identity](https://github.com/node-and-norm/.github/blob/main/assets/brand/README.md)
+[Research integrity](https://nodeandnorm.org/about/research-integrity/) · [ORCID](https://orcid.org/0009-0001-8121-2878) · [Google Scholar](https://scholar.google.com/citations?user=gpjuvs8AAAAJ) · [Shared visual identity](https://github.com/node-and-norm/.github/blob/main/assets/brand/README.md)
